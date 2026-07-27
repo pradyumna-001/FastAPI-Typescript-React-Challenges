@@ -1,0 +1,63 @@
+# ---------- Python / FastAPI ----------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# ---------- Virtual envs ----------
+.venv/
+venv/
+env/
+ENV/
+fastapi_env/
+
+# ---------- Secrets & env files ----------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---------- IDE / editor ----------
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ---------- Node / TypeScript / React (planned) ----------
+node_modules/
+.next/
+out/
+.parcel-cache/
+.tsbuildinfo
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---------- Challenge solution files (read AFTER attempting) ----------
+# Reference solutions live next to each challenge; they should NOT
+# leak into the public repo. Keep briefs + scaffolds, hide solutions.
+**/solution.py
+**/solution.ts
+**/solution.tsx
+
+# Per-challenge scratch / local attempts
+**/.attempts/
+**/.scratch/
